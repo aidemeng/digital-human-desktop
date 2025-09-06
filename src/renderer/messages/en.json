@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "features": "Services",
+    "records": "Records"
+  },
+  "auth": {
+    "login": "SIGN IN",
+    "register": "SIGN UP",
+    "logout": "LOGOUT",
+    "contact": "CONTACT US"
+  },
+  "login": {
+    "login": "SIGN IN",
+    "register": "SIGN UP",
+    "welcomeBack": "Welcome back",
+    "subtitle": "Login to Astro Lab account",
+    "username": "Username",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "usernamePlaceholder": "Enter your username",
+    "passwordPlaceholder": "Enter your password",
+    "usernameRequired": "Please enter your username",
+    "usernameTooShort": "Username must be at least 3 characters",
+    "passwordRequired": "Please enter your password",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "loggingIn": "Logging in...",
+    "noAccount": "No account?",
+    "loginSuccess": "Login successful",
+    "loginSuccessRedirecting": "Login successful, redirecting to home...",
+    "loginFailed": "Login failed, please check your username and password",
+    "loginFailedGeneral": "Login failed, please try again later"
+  },
+  "register": {
+    "login": "SIGN IN",
+    "register": "SIGN UP",
+    "title": "Create Account",
+    "subtitle": "Create your Astro Lab account",
+    "username": "Username",
+    "password": "Password",
+    "usernamePlaceholder": "Enter your username",
+    "passwordPlaceholder": "Enter your password",
+    "usernameRequired": "Please enter your username",
+    "usernameTooShort": "Username must be at least 3 characters",
+    "passwordRequired": "Please enter your password",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "registerSuccess": "Registration successful",
+    "registerFailed": "Registration failed, please try another username",
+    "registerSuccessRedirecting": "Registration successful, redirecting to home...",
+    "registerFailedGeneral": "Registration failed, please try again later",
+    "hasAccount": "Already have an account?",
+    "registering": "Registering...",
+    "passwordStrength": {
+      "weak": "Weak",
+      "medium": "Medium",
+      "strong": "Strong",
+      "veryStrong": "Very Strong",
+      "passwordRequirement": "Password must be at least 6 characters, and must contain at least two of letters, numbers, and symbols"
+    }
+  },
+  "user": {
+    "balance": "Current Balance",
+    "recharge": "Recharge",
+    "id": "ID"
+  },
+  "record": {
+    "title": "Task Records",
+    "search": "Search task records...",
+    "loading": "Loading...",
+    "noRecords": "No records found",
+    "id": "Task ID",
+    "flowInfo": "Workflow",
+    "total": "Total",
+    "statusName": "Status",
+    "gmtCreate": "Created Time",
+    "status": {
+      "processing": "Processing",
+      "completed": "Completed",
+      "failed": "Failed",
+      "waiting": "Waiting"
+    },
+    "unknownWorkflow": "Unknown Workflow"
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Flexible pricing plans to meet your needs",
+    "popular": "Most Popular",
+    "buyNow": "Buy Now",
+    "features": "Features",
+    "amount": "Credit Amount",
+    "currency": "$"
+  },
+  "payment": {
+    "confirmOrder": "Confirm Order",
+    "price": "${price}",
+    "productName": "Product Name",
+    "account": "Account",
+    "paymentMethod": "Payment Method",
+    "alipay": "Alipay",
+    "confirm": "Confirm Payment",
+    "processing": "Processing...",
+    "agreement": "By clicking Confirm Payment, you agree to our Terms of Service and Privacy Policy"
+  },
+  "workflow": {
+    "author": "Astro Lab",
+    "stopPolling": "Component unmount, stop all polling tasks",
+    "generating": "Generating...",
+    "generateSuccess": "Generate completed",
+    "generateFailed": "Generate failed",
+    "runWorkflowFailed": "Run workflow failed",
+    "submitTaskFailed": "Submit task failed",
+    "inputParams": "Input Parameters",
+    "uploadImageFailed": "Upload image failed",
+    "imageTypeError": "Please upload an image file",
+    "imageSizeError": "Image size must be less than 10MB",
+    "agentComingSoon": "coming soon~",
+    "inputArea": "Input Area",
+    "outputDescription": "Output Description",
+    "clickOrDragToUploadImage": "Click or drag to upload image",
+    "supportJpgPngFormatSizeLessThan10MB": "Support jpg, png format, size less than 10MB",
+    "run": "Run",
+    "taskAlreadyRunning": "A task is already running, please wait for it to complete",
+    "flowMode": "Flow Mode",
+    "agentMode": "Agent Mode",
+    "agentDescription": "Agent mode is under development, which will provide you with a more intelligent conversational AI assistant experience.",
+    "noWorkflowsAvailable": "No workflows available",
+    "invalidWorkflowId": "Invalid workflow ID",
+    "workflowNotFound": "Workflow not found",
+    "backToFlows": "Back to Flows",
+    "notifyWhenReady": "Notify When Ready"
+  },
+  "chat": {
+    "copyCode": "Copy Code",
+    "inputPlaceholder": "Enter your question...",
+    "imageTypeError": "Please upload an image file",
+    "imageSizeError": "Image size must be less than 10MB"
+  },
+  "toast": {
+    "taskCompleted": "Task completed",
+    "taskFailed": "Task execution failed",
+    "loginSuccess": "Login successful",
+    "loginFailed": "Login failed",
+    "registerSuccess": "Registration successful",
+    "registerFailed": "Registration failed",
+    "getPricingFailed": "Failed to get pricing templates",
+    "paymentFailed": "Failed to create payment order",
+    "getComfyFlowInfoFailed": "Failed to get workflow information",
+    "taskPollingTimeout": "Task timeout, please try again later"
+  },
+  "footer": {
+    "copyright": "Powered by Astro"
+  },
+  "language": {
+    "switch": "Switch Language",
+    "zh": "中文",
+    "en": "English"
+  },
+  "home": {
+    "design": {
+      "title": "Unleash AI Creative Potential",
+      "subtitle": "Empowering Your Design Workflow",
+      "description": "Explore a suite of AI-powered design tools, from concept ideation to image processing, helping you boost efficiency and spark inspiration.",
+      "exploreButton": "Explore Design Workflows",
+      "highlights": {
+        "title": "Featured Design Workflows",
+        "logo": {
+          "title": "Logo Concept Generation",
+          "description": "Input brand information and style preferences to quickly get diverse logo design inspirations."
+        },
+        "style": {
+          "title": "Image Style Transfer",
+          "description": "Apply the artistic style of any image to your photos or design drafts."
+        },
+        "ui": {
+          "title": "UI Mockup Sketching",
+          "description": "Generate varied UI interface design proposals based on text descriptions or simple wireframes."
+        },
+        "background": {
+          "title": "Smart Background Removal",
+          "description": "One-click background removal for easy cutouts, suitable for e-commerce, posters, etc."
+        },
+        "viewButton": "View Details"
+      },
+      "viewAllButton": "View All Workflows"
+    }
+  }
+}

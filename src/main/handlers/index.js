@@ -16,7 +16,10 @@ export function registerHandlers() {
   
   // 系统相关
   registerSystemHandlers()
-  
+
+  // 应用窗口控制相关
+  registerAppHandlers()
+
   console.log('All IPC handlers registered successfully')
 }
 
@@ -237,6 +240,72 @@ function registerSystemHandlers() {
     } catch (error) {
       console.error('Failed to get user data path:', error)
       throw error
+    }
+  })
+
+  // 窗口状态检查
+  ipcMain.handle('win:is-maximized', async (event) => {
+    try {
+      const { BrowserWindow } = await import('electron')
+      const win = BrowserWindow.fromWebContents(event.sender)
+      return win ? win.isMaximized() : false
+    } catch (error) {
+      console.error('Failed to check window maximized state:', error)
+      return false
+    }
+  })
+}
+
+// 应用窗口控制处理器
+function registerAppHandlers() {
+  ipcMain.handle('app.minimize', async (event) => {
+    try {
+      const { BrowserWindow } = await import('electron')
+      const win = BrowserWindow.fromWebContents(event.sender)
+      if (win) {
+        win.minimize()
+      }
+    } catch (error) {
+      console.error('Failed to minimize window:', error)
+    }
+  })
+
+  ipcMain.handle('app.maximize', async (event) => {
+    try {
+      const { BrowserWindow } = await import('electron')
+      const win = BrowserWindow.fromWebContents(event.sender)
+      if (win) {
+        if (win.isMaximized()) {
+          win.restore()
+        } else {
+          win.maximize()
+        }
+      }
+    } catch (error) {
+      console.error('Failed to maximize window:', error)
+    }
+  })
+
+  ipcMain.handle('app.close', async (event) => {
+    try {
+      const { BrowserWindow } = await import('electron')
+      const win = BrowserWindow.fromWebContents(event.sender)
+      if (win) {
+        win.close()
+      }
+    } catch (error) {
+      console.error('Failed to close window:', error)
+    }
+  })
+
+  ipcMain.handle('app.isMaximized', async (event) => {
+    try {
+      const { BrowserWindow } = await import('electron')
+      const win = BrowserWindow.fromWebContents(event.sender)
+      return win ? win.isMaximized() : false
+    } catch (error) {
+      console.error('Failed to check window maximized state:', error)
+      return false
     }
   })
 }

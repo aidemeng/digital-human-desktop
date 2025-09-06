@@ -41,6 +41,14 @@ const electronAPI = {
     getUserDataPath: () => ipcRenderer.invoke('system:get-user-data-path')
   },
 
+  // 窗口控制API
+  app: {
+    minimize: () => ipcRenderer.invoke('app.minimize'),
+    maximize: () => ipcRenderer.invoke('app.maximize'),
+    close: () => ipcRenderer.invoke('app.close'),
+    isMaximized: () => ipcRenderer.invoke('app.isMaximized')
+  },
+
   // 事件监听
   on: (channel, callback) => {
     const validChannels = [

@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "home": "首页",
+    "pricing": "定价",
+    "features": "功能",
+    "records": "记录"
+  },
+  "auth": {
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "contact": "联系我们"
+  },
+  "login": {
+    "login": "登录",
+    "register": "注册",
+    "welcomeBack": "欢迎回来",
+    "subtitle": "登录您的 Astro Lab 星盘账户",
+    "username": "用户名",
+    "password": "密码",
+    "forgotPassword": "忘记密码?",
+    "usernamePlaceholder": "输入您的用户名",
+    "passwordPlaceholder": "输入您的密码",
+    "usernameRequired": "请输入用户名",
+    "usernameTooShort": "用户名至少需要3个字符",
+    "passwordRequired": "请输入密码",
+    "loggingIn": "登录中...",
+    "noAccount": "还没有账户?",
+    "loginSuccess": "登录成功",
+    "loginSuccessRedirecting": "登录成功，正在跳转到首页...",
+    "loginFailed": "登录失败，请检查用户名和密码",
+    "loginFailedGeneral": "登录失败，请稍后再试"
+  },
+  "register": {
+    "login": "登录",
+    "register": "注册",
+    "title": "创建账户",
+    "subtitle": "创建您的 Astro Lab 星盘账户",
+    "username": "用户名",
+    "password": "密码",
+    "usernamePlaceholder": "输入您的用户名",
+    "passwordPlaceholder": "输入您的密码",
+    "usernameRequired": "请输入用户名",
+    "usernameTooShort": "用户名至少需要3个字符",
+    "passwordRequired": "请输入密码",
+    "passwordTooShort": "密码至少需要6个字符",
+    "registerSuccess": "注册成功",
+    "registerFailed": "注册失败，请尝试其他用户名",
+    "registerSuccessRedirecting": "注册成功，正在跳转到首页...",
+    "registerFailedGeneral": "注册失败，请稍后再试",
+    "hasAccount": "已有账户?",
+    "registering": "注册中...",
+    "passwordStrength": {
+      "weak": "弱",
+      "medium": "中等",
+      "strong": "强",
+      "veryStrong": "非常强",
+      "passwordRequirement": "密码至少需要6个字符，且必须包含字母、数字、符号中的至少两种"
+    }
+  },
+  "user": {
+    "balance": "当前余额",
+    "recharge": "充值",
+    "id": "ID"
+  },
+  "record": {
+    "title": "任务记录",
+    "search": "搜索任务记录...",
+    "loading": "加载中...",
+    "noRecords": "暂无记录",
+    "id": "任务ID",
+    "flowInfo": "工作流",
+    "total": "总额",
+    "statusName": "状态",
+    "gmtCreate": "创建时间",
+    "status": {
+      "processing": "生成中",
+      "completed": "已完成",
+      "failed": "失败",
+      "waiting": "等待中"
+    },
+    "unknownWorkflow": "未知工作流"
+  },
+  "pricing": {
+    "title": "选择适合您的计划",
+    "subtitle": "灵活的定价方案，满足您的不同需求",
+    "popular": "最受欢迎",
+    "buyNow": "立即购买",
+    "features": "功能特点",
+    "amount": "充值额度",
+    "currency": "¥"
+  },
+  "payment": {
+    "confirmOrder": "确认订单",
+    "price": "¥{price}",
+    "productName": "商品名称",
+    "account": "账号",
+    "paymentMethod": "支付方式",
+    "alipay": "支付宝",
+    "confirm": "确认支付",
+    "processing": "处理中...",
+    "agreement": "点击确认支付，即表示您同意我们的服务条款和隐私政策"
+  },
+  "workflow": {
+    "author": "星盘团队",
+    "stopPolling": "组件卸载，停止所有轮询任务",
+    "generating": "正在生成...",
+    "generateSuccess": "生成完成",
+    "generateFailed": "生成失败",
+    "runWorkflowFailed": "运行工作流失败",
+    "submitTaskFailed": "提交任务失败",
+    "inputParams": "输入参数",
+    "uploadImageFailed": "上传图片失败",
+    "imageTypeError": "请上传图片文件",
+    "imageSizeError": "图片大小不能超过10MB",
+    "agentComingSoon": "敬请期待~",
+    "inputArea": "输入区域",
+    "outputDescription": "输出说明",
+    "clickOrDragToUploadImage": "点击或拖拽上传图片",
+    "supportJpgPngFormatSizeLessThan10MB": "支持jpg、png格式，大小10MB以内",
+    "run": "运行",
+    "taskAlreadyRunning": "已有任务正在运行，请等待完成",
+    "flowMode": "工作流模式",
+    "agentMode": "智能体模式",
+    "agentDescription": "智能体模式正在开发中，将为您提供更智能的对话式AI助手体验。",
+    "noWorkflowsAvailable": "暂无可用工作流",
+    "invalidWorkflowId": "无效的工作流ID",
+    "workflowNotFound": "工作流未找到",
+    "backToFlows": "返回工作流",
+    "notifyWhenReady": "上线时通知我"
+  },
+  "chat": {
+    "copyCode": "复制代码",
+    "inputPlaceholder": "输入您的问题...",
+    "imageTypeError": "请上传图片文件",
+    "imageSizeError": "图片大小不能超过10MB"
+  },
+  "toast": {
+    "taskCompleted": "任务已完成",
+    "taskFailed": "任务执行失败",
+    "loginSuccess": "登录成功",
+    "loginFailed": "登录失败",
+    "registerSuccess": "注册成功",
+    "registerFailed": "注册失败",
+    "getPricingFailed": "获取定价模板失败",
+    "paymentFailed": "创建支付订单失败",
+    "getComfyFlowInfoFailed": "获取工作流信息失败",
+    "getTaskHistoryFailed": "获取任务记录失败",
+    "taskPollingTimeout": "任务超时，请稍后再试"
+  },
+  "home": {
+    "design": {
+      "title": "释放 AI 创意潜能",
+      "subtitle": "提升您的创作效率",
+      "description": "探索一系列 AI 驱动的创作工具，从概念构思到图像处理，帮助您提升效率并激发灵感。",
+      "exploreButton": "探索创作工具",
+      "highlights": {
+        "title": "精选创作工具",
+        "logo": {
+          "title": "Logo 概念生成",
+          "description": "输入品牌信息和风格偏好，快速获得多种 Logo 设计灵感。"
+        },
+        "style": {
+          "title": "图像风格迁移",
+          "description": "将任意图片的艺术风格应用到您的照片或设计稿上。"
+        },
+        "ui": {
+          "title": "UI 界面设计",
+          "description": "生成多样化的 UI 界面设计提案，基于文本描述或简单线框图。"
+        },
+        "background": {
+          "title": "智能背景去除",
+          "description": "一键去除图片背景，适用于电商、海报等场景。"
+        },
+        "viewButton": "查看详情"
+      },
+      "viewAllButton": "查看所有创作工具"
+    }
+  },
+  "footer": {
+    "copyright": "Astro Lab 版权所有"
+  },
+  "language": {
+    "switch": "切换语言",
+    "zh": "中文",
+    "en": "English"
+  }
+}

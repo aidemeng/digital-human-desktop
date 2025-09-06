@@ -6,13 +6,17 @@ export default defineConfig({
   main: {
     plugins: [externalizeDepsPlugin()],
     build: {
+      outDir: 'dist/main',
       rollupOptions: {
         external: ['better-sqlite3']
       }
     }
   },
   preload: {
-    plugins: [externalizeDepsPlugin()]
+    plugins: [externalizeDepsPlugin()],
+    build: {
+      outDir: 'dist/preload'
+    }
   },
   renderer: {
     resolve: {
@@ -26,6 +30,9 @@ export default defineConfig({
       }
     },
     plugins: [react()],
+    build: {
+      outDir: 'dist/renderer'
+    },
     server: {
       port: 3000
     }
