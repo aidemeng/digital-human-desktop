@@ -1,5 +1,3 @@
-'use client';
-
 import { Button } from '@/components/ui/button';
 import { Play, User, Loader } from 'lucide-react';
 import { AvatarTemplate } from '@/lib/api/avatarTemplates';

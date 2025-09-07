@@ -21,12 +21,17 @@ export default defineConfig({
   renderer: {
     resolve: {
       alias: {
-        '@': resolve('src/renderer/src'),
-        '@components': resolve('src/renderer/src/components'),
-        '@pages': resolve('src/renderer/src/pages'),
-        '@stores': resolve('src/renderer/src/stores'),
-        '@utils': resolve('src/renderer/src/utils'),
-        '@api': resolve('src/renderer/src/api')
+        '@': resolve('src/renderer'),
+        '@components': resolve('src/renderer/components'),
+        '@pages': resolve('src/renderer/pages'),
+        '@stores': resolve('src/renderer/store'),
+        '@utils': resolve('src/renderer/lib/utils'),
+        '@api': resolve('src/renderer/lib/api'),
+        '@lib': resolve('src/renderer/lib'),
+        '@types': resolve('src/renderer/types'),
+        '@services': resolve('src/renderer/services'),
+        '@i18n': resolve('src/renderer/i18n'),
+        '@messages': resolve('src/renderer/messages')
       }
     },
     plugins: [react()],

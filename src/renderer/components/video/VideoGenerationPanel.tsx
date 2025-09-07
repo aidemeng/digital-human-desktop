@@ -1,5 +1,3 @@
-'use client';
-
 import ContentPreview from './ContentPreview';
 import VideoPreview from './VideoPreview';
 import GenerateButton from './GenerateButton';

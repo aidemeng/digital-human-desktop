@@ -1,5 +1,3 @@
-'use client';
-
 import { useState, useEffect, useRef } from 'react';
 import { ChevronDown, Play, Pause, Volume2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';

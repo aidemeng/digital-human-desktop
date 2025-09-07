@@ -1,5 +1,3 @@
-'use client';
-
 interface ContentPreviewProps {
   audioUrl: string | null;
 }

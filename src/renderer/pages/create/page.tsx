@@ -1,7 +1,6 @@
-'use client';
-
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router-dom';
+import { ArrowLeft } from 'lucide-react';
 
 import { ContentGenerationPanel } from '@/components/create/ContentGenerationPanel';
 import { ScriptEditor } from '@/components/create/ScriptEditor';
@@ -10,7 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Toast } from '@/components/ui/toast';
 
 export default function CreatePage() {
-  const router = useRouter();
+  const navigate = useNavigate();
   const [script, setScript] = useState('');
   const [title, setTitle] = useState('');
   const [voiceSpeed, setVoiceSpeed] = useState(1.0);
@@ -50,12 +49,27 @@ export default function CreatePage() {
     });
 
     // 跳转到视频生成页面
-    router.push(`/video?${params.toString()}`);
+    navigate(`/video?${params.toString()}`);
+  };
+
+  const handleGoBack = () => {
+    navigate(-1);
   };
 
   return (
-    <div className="min-h-screen pt-14">
-      <div className="h-[calc(100vh-7.5rem)] flex border-t border-t-white/10">
+    <div className="min-h-screen pt-6">
+      {/* 返回按钮区域 */}
+      <div className="px-6 pb-4">
+        <button
+          onClick={handleGoBack}
+          className="flex items-center space-x-2 text-white/70 hover:text-white/90 transition-colors"
+        >
+          <ArrowLeft className="h-5 w-5" />
+          <span className="text-sm font-medium">返回</span>
+        </button>
+      </div>
+
+      <div className="h-[calc(100vh-7.5rem)] flex">
         {/* 第一栏：文案生成 */}
         <div className="w-[25%] p-6 pt-7 overflow-y-auto">
           <ContentGenerationPanel onScriptGenerated={handleScriptGenerated} />

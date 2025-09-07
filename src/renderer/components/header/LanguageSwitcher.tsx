@@ -1,28 +1,14 @@
-'use client';
-
 import { useState, useEffect, useRef } from 'react';
-import { useRouter, usePathname } from '@/i18n/navigation';
-import { useTranslations } from 'next-intl';
+import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function LanguageSwitcher() {
-  const t = useTranslations();
-  const router = useRouter();
-  const pathname = usePathname();
+  const { t, i18n } = useTranslation();
   const [isOpen, setIsOpen] = useState(false);
-  const [currentLocale, setCurrentLocale] = useState('zh');
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  // 检测当前语言
-  useEffect(() => {
-    // 从URL中获取当前语言
-    const pathParts = window.location.pathname.split('/');
-    if (pathParts[1] === 'en') {
-      setCurrentLocale('en');
-    } else {
-      setCurrentLocale('zh');
-    }
-  }, [pathname]);
+  // 获取当前语言
+  const currentLocale = i18n.language;
 
   // 点击外部关闭下拉菜单
   useEffect(() => {
@@ -40,7 +26,7 @@ export default function LanguageSwitcher() {
 
   // 切换语言
   const switchLanguage = (locale: string) => {
-    router.replace(pathname, { locale });
+    i18n.changeLanguage(locale);
     setIsOpen(false);
   };
 

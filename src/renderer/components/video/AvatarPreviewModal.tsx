@@ -1,5 +1,3 @@
-'use client';
-
 import { User, Loader } from 'lucide-react';
 import { AvatarTemplate, getStatusText } from '@/lib/api/avatarTemplates';
 

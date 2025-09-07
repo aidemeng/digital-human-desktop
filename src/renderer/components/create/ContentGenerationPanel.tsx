@@ -1,5 +1,3 @@
-'use client';
-
 import { useState } from 'react';
 import { Library, TrendingUp, Video } from 'lucide-react';
 import { HotTrendsTab } from './tabs/HotTrendsTab';

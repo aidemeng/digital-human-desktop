@@ -21,19 +21,23 @@
     "noFallthroughCasesInSwitch": true,
 
     /* Path mapping */
-    "baseUrl": "./src/renderer/src",
+    "baseUrl": "./src/renderer",
     "paths": {
       "@/*": ["*"],
       "@components/*": ["components/*"],
       "@pages/*": ["pages/*"],
-      "@stores/*": ["stores/*"],
-      "@utils/*": ["utils/*"],
-      "@api/*": ["api/*"],
-      "@types/*": ["types/*"]
+      "@stores/*": ["store/*"],
+      "@utils/*": ["lib/utils/*"],
+      "@api/*": ["lib/api/*"],
+      "@lib/*": ["lib/*"],
+      "@types/*": ["types/*"],
+      "@services/*": ["services/*"],
+      "@i18n/*": ["i18n/*"],
+      "@messages/*": ["messages/*"]
     }
   },
   "include": [
-    "src/renderer/src/**/*",
+    "src/renderer/**/*",
     "src/preload/**/*"
   ],
   "exclude": [

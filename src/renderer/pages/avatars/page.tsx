@@ -1,5 +1,3 @@
-'use client';
-
 import { useState, useEffect } from 'react';
 import {
   AvatarTemplate,
@@ -54,7 +52,7 @@ export default function AvatarsPage() {
   };
 
   return (
-    <div className="min-h-screen pt-20 p-6">
+    <div className="min-h-screen p-6">
       <div className="max-w-7xl mx-auto">
         <AvatarPageHeader onCreateClick={() => setShowUploadModal(true)} />
 

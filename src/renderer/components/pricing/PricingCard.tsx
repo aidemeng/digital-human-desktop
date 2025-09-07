@@ -1,6 +1,6 @@
 import { PaymentTemplate } from '@/types/payment';
 import { motion } from 'framer-motion';
-import { useTranslations } from 'next-intl';
+import { useTranslation } from 'react-i18next';
 
 interface PricingCardProps {
   template: PaymentTemplate;
@@ -9,7 +9,7 @@ interface PricingCardProps {
 }
 
 export default function PricingCard({ template, isPopular, onPurchase }: PricingCardProps) {
-  const t = useTranslations();
+  const { t } = useTranslation();
 
   // 格式化价格显示
   const formatPrice = (price: number): string => {

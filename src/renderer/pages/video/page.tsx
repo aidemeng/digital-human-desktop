@@ -1,7 +1,5 @@
-'use client';
-
 import { useState, useEffect } from 'react';
-import { useSearchParams } from 'next/navigation';
+import { useLocation } from 'react-router-dom';
 import { AvatarTemplate, getAvatarTemplates } from '@/lib/api/avatarTemplates';
 import { generateVideo, pollVideoStatus } from '@/lib/api/video';
 import {
@@ -11,7 +9,8 @@ import {
 } from '@/components/video';
 
 export default function VideoPage() {
-  const searchParams = useSearchParams();
+  const location = useLocation();
+  const searchParams = new URLSearchParams(location.search);
   const [selectedAvatar, setSelectedAvatar] = useState<number | null>(null);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
   const [projectId, setProjectId] = useState<number | null>(null);

@@ -1,9 +1,7 @@
-'use client';
-
 import { useState } from 'react';
 import { PaymentTemplate } from '@/types/payment';
 import { useUserStore } from '@/store/userStore';
-import { useTranslations } from 'next-intl';
+import { useTranslation } from 'react-i18next';
 
 interface PaymentModalProps {
   isOpen: boolean;
@@ -20,7 +18,7 @@ export default function PaymentModal({
   onConfirm,
   isLoading,
 }: PaymentModalProps) {
-  const t = useTranslations();
+  const { t } = useTranslation();
   const [selectedPayment, setSelectedPayment] = useState<string>('ALIPAY');
   const { user } = useUserStore();
 

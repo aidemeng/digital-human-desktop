@@ -1,8 +1,6 @@
-'use client';
-
 import { useState, useEffect } from 'react';
-import { useRouter } from '@/i18n/navigation';
-import { useTranslations } from 'next-intl';
+import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { PaymentTemplate } from '@/types/payment';
 import { getPaymentTemplates, tradePagePay, handlePaymentResult } from '@/lib/api/payment';
 import { useUserStore } from '@/store/userStore';
@@ -11,8 +9,8 @@ import PricingCard from '@/components/pricing/PricingCard';
 import PaymentModal from '@/components/payment/PaymentModal';
 
 export default function PricingPage() {
-  const router = useRouter();
-  const t = useTranslations();
+  const navigate = useNavigate();
+  const { t } = useTranslation();
   const { user } = useUserStore();
   const [templates, setTemplates] = useState<PaymentTemplate[]>([]);
   const [selectedTemplate, setSelectedTemplate] = useState<PaymentTemplate | null>(null);
@@ -37,7 +35,7 @@ export default function PricingPage() {
 
   const handlePurchase = (template: PaymentTemplate) => {
     if (!user) {
-      router.push('/login');
+      navigate('/login');
       return;
     }
     setSelectedTemplate(template);
@@ -68,7 +66,7 @@ export default function PricingPage() {
   };
 
   return (
-    <div className="min-h-screen pt-24 pb-16">
+    <div className="min-h-screen pt-6 pb-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* 页面标题 */}
         <div className="text-center mb-12 md:mb-16 lg:mb-20">
